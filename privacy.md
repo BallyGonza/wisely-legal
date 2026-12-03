@@ -20,7 +20,7 @@ Estos datos no salen de tu dispositivo salvo en los casos de la sección siguien
 | Servicio | Qué se envía | Cuándo |
 | --- | --- | --- |
 | Firebase Crashlytics (Google) | Informe técnico de errores: traza del error, modelo y sistema operativo del dispositivo, versión de la app y un identificador de instalación. No incluye tus transacciones ni montos. | Cuando la app falla o registra un error. |
-| Proveedor de IA que elijas (OpenAI, Google Gemini, Anthropic, OpenCode o un servidor propio) | El texto que escribís o dictás, las fotos de tickets o productos que mandás a analizar y el contexto necesario para responder (por ejemplo, nombres de tus cuentas y categorías). | Solo si configurás un proveedor con tu propia clave y usás una función de Wisely IA. Con la IA en el dispositivo, nada sale del teléfono. |
+| Proveedor de IA que elijas (OpenAI, Google Gemini, Anthropic, OpenCode o un servidor propio) | El texto que escribís o dictás, las fotos de tickets o productos que mandás a analizar y el contexto necesario para responder (por ejemplo, nombres de tus cuentas y categorías). | Solo si configurás un proveedor con tu propia clave y usás una función de Cosmo. Con la IA en el dispositivo, nada sale del teléfono. |
 | Open Food Facts | Solo el código de barras escaneado. | Cuando escaneás un producto nuevo en Wisely Market, para sugerir su nombre, marca e imagen. |
 | Reconocimiento de voz del sistema (Apple o Google) | El audio que dictás. | Cuando dictás un gasto. Lo procesa el servicio de voz de tu sistema operativo según sus propias políticas. |
 | App Store o Google Play | Los datos de la compra. | Cuando comprás o restaurás Wisely Pro. Wisely no recibe ni guarda datos de pago. |
@@ -31,7 +31,7 @@ Cada proveedor trata los datos según su propia política de privacidad. Para la
 
 - **Cámara**: escanear códigos de barras y sacar fotos para adjuntar.
 - **Fotos**: elegir imágenes para adjuntar y guardar las que exportás.
-- **Micrófono y reconocimiento de voz**: dictar gastos a Wisely IA.
+- **Micrófono y reconocimiento de voz**: dictar gastos a Cosmo.
 - **Ubicación**: solo cuando la pedís, para sugerir el mercado guardado más cercano. La ubicación no sale de tu teléfono.
 
 Podés negar o revocar cualquier permiso desde los ajustes del sistema; solo deja de funcionar la función que lo usa.
@@ -74,7 +74,7 @@ This data does not leave your device except as described in the next section, or
 | Service | What is sent | When |
 | --- | --- | --- |
 | Firebase Crashlytics (Google) | A technical error report: the stack trace, device model and operating system, app version and an installation identifier. It does not include your transactions or amounts. | When the app crashes or records an error. |
-| The AI provider you choose (OpenAI, Google Gemini, Anthropic, OpenCode or your own server) | The text you type or dictate, the receipt or product photos you send for analysis, and the context needed to answer (for example, the names of your accounts and categories). | Only if you set up a provider with your own key and use a Wisely AI feature. With on-device AI, nothing leaves the phone. |
+| The AI provider you choose (OpenAI, Google Gemini, Anthropic, OpenCode or your own server) | The text you type or dictate, the receipt or product photos you send for analysis, and the context needed to answer (for example, the names of your accounts and categories). | Only if you set up a provider with your own key and use a Cosmo feature. With on-device AI, nothing leaves the phone. |
 | Open Food Facts | Only the scanned barcode. | When you scan a new product in Wisely Market, to suggest its name, brand and image. |
 | The system speech recognizer (Apple or Google) | The audio you dictate. | When you dictate an expense. Your operating system's speech service processes it under its own policies. |
 | App Store or Google Play | The purchase details. | When you buy or restore Wisely Pro. Wisely never receives or stores payment details. |
@@ -85,7 +85,7 @@ Each provider handles data under its own privacy policy. For AI, the relationshi
 
 - **Camera**: scan barcodes and take photos to attach.
 - **Photos**: pick images to attach and save the ones you export.
-- **Microphone and speech recognition**: dictate expenses to Wisely AI.
+- **Microphone and speech recognition**: dictate expenses to Cosmo.
 - **Location**: only when you ask, to suggest the nearest saved store. Your location never leaves your phone.
 
 You can deny or revoke any permission in the system settings; only the feature that needs it stops working.
