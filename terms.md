@@ -8,7 +8,7 @@ Al usar Wisely aceptás estos términos. Si comprás Wisely Pro en el App Store,
 
 ## La app
 
-Wisely te ayuda a registrar y entender tus finanzas personales. Es una herramienta de organización: no es un banco, no mueve dinero y no da asesoramiento financiero, impositivo ni de inversión. Las sugerencias de Wisely IA pueden tener errores; revisalas antes de guardarlas.
+Wisely te ayuda a registrar y entender tus finanzas personales. Es una herramienta de organización: no es un banco, no mueve dinero y no da asesoramiento financiero, impositivo ni de inversión. Las sugerencias de Cosmo pueden tener errores; revisalas antes de guardarlas.
 
 ## Tus datos
 
@@ -54,7 +54,7 @@ By using Wisely you accept these terms. If you buy Wisely Pro on the App Store, 
 
 ## The app
 
-Wisely helps you record and understand your personal finances. It is an organizing tool: it is not a bank, it does not move money, and it does not give financial, tax or investment advice. Wisely AI suggestions can be wrong; check them before saving.
+Wisely helps you record and understand your personal finances. It is an organizing tool: it is not a bank, it does not move money, and it does not give financial, tax or investment advice. Cosmo suggestions can be wrong; check them before saving.
 
 ## Your data
 
